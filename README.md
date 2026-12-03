@@ -2,7 +2,7 @@
   <img src="docs/assets/urbaniq-banner.jpg" alt="UrbanIQ — Smarter cities. Faster fixes." width="100%" />
 </p>
 
-<h3 align="center">Smarter cities. Faster fixes. 🇮🇳 Built for India.</h3>
+<h3 align="center">WINNER PROJECT | Smarter cities. Faster fixes. 🇮🇳 Built for India.</h3>
 
 <p align="center">
   AI-assisted municipal complaint triage: from a citizen's photo or sentence to a routed, prioritised ticket in seconds,<br/>
